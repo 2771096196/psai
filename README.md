@@ -47,7 +47,7 @@ Photoshop 精修之间反复往返的创作者。
 - **断线恢复**　回到原对话，点「查看本轮回复」读取已保存的内容，避免重复提交。
 - **更多创作方式**　新增 GPT Image 2.6、Flare 和 Sunburst 静态生图。也可在「创作」整理 Midjourney 提示词，在其官网生成后置入下载结果。
 
-Windows 2.5.1 从 GitHub 下载。百度网盘暂为 2.2.2，旧版下载入口保留在下方。
+[百度网盘下载 Windows 2.5.1](https://pan.baidu.com/s/1ayY3s3a1oWKYBKUZDs_ESw?pwd=7777)（提取码 **7777**，永久有效）。运行 EXE 自动安装或更新，也可以用 ZIP 手动安装。两个渠道提供同版文件，SHA-256 见 GitHub 发布说明。
 
 ## Windows 2.2.2 · 透明辉光、大图处理与工坊修复（历史版）
 
@@ -393,7 +393,8 @@ Photoshop UXP 存储。更新前请备份。
 - [GitHub 主仓 · Windows 2.5.1 预发布](https://github.com/2771096196/psai/releases/tag/v2.5.1)
 - [GitHub 备用镜像 · Windows 2.5.1 预发布](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.1)
 - [GitHub · Windows 2.0.1 稳定历史版](https://github.com/2771096196/psai/releases/tag/v2.0.1)
-- [百度网盘 · Windows 2.2.2 / 安装器 r2](https://pan.baidu.com/s/1SRWh1TUFCek5F953ZRG-wg?pwd=1234)（提取码：`1234`，永久有效，EXE + ZIP）
+- [百度网盘 · Windows 2.5.1](https://pan.baidu.com/s/1ayY3s3a1oWKYBKUZDs_ESw?pwd=7777)（提取码 `7777`，永久有效，EXE + ZIP）
+- [百度网盘 · Windows 旧版 2.2.2 / 安装器 r2](https://pan.baidu.com/s/1SRWh1TUFCek5F953ZRG-wg?pwd=1234)（提取码：`1234`，永久有效，EXE + ZIP）
 - [百度网盘 · Windows 旧版 2.2.1 / 安装器 r4](https://pan.baidu.com/s/1OaS2AYEjv16HG-FFA79WEw?pwd=jr37)（提取码：`jr37`，EXE + ZIP）
 - [百度网盘 · Windows 2.1.0 历史版](https://pan.baidu.com/s/1dmtggvoJ1GQvhoS1xGwjxA?pwd=7777)（提取码：`7777`，永久有效）
 - [百度网盘 · Windows 1.5.1 历史版](https://pan.baidu.com/s/1hYnnX6qBmLpRAJXAS8NN7w?pwd=7777)（提取码：`7777`，此旧分享不提供 2.1.0）
@@ -419,7 +420,7 @@ Photoshop UXP 存储。更新前请备份。
 | macOS Apple Silicon | 2.0.0（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.0.0-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.0.0-macos-arm64) | 尚未提供 |
 | macOS Apple Silicon | 1.5.1（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v1.5.1-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v1.5.1-macos-arm64) | [下载](https://pan.baidu.com/s/1c1VHg00ToS5YzgFKCJ_BaA?pwd=7777)，`7777` |
 | macOS Apple Silicon | 1.5.0（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v1.5.0-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v1.5.0-macos-arm64) | [下载](https://pan.baidu.com/s/1Wn0wueAA6DHd6K72NRECEw?pwd=1234)，`1234` |
-| Windows x64 | 2.5.1（当前预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.5.1) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.1) | — |
+| Windows x64 | 2.5.1（当前预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.5.1) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.1) | [下载](https://pan.baidu.com/s/1ayY3s3a1oWKYBKUZDs_ESw?pwd=7777)，`7777`，永久有效，EXE + ZIP |
 | Windows x64 | 2.2.2 / r2（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.2.2) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2) | [下载](https://pan.baidu.com/s/1SRWh1TUFCek5F953ZRG-wg?pwd=1234)，`1234`，永久有效，EXE + ZIP |
 | Windows x64 | 2.2.1 / r4（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.2.1) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.1) | [下载](https://pan.baidu.com/s/1OaS2AYEjv16HG-FFA79WEw?pwd=jr37)，`jr37`，EXE + ZIP |
 | Windows x64 | 2.1.1（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.1.1) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.1.1) | 未提供独立分享 |
