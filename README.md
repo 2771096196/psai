@@ -9,15 +9,15 @@
 <p align="center"><strong>框选一句话，生成新可能；把光线、场景和灵感留在可编辑的 Photoshop 图层里。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/2771096196/psai/releases/tag/v2.2.2">下载 Windows 2.2.2 预发布版</a> ·
-  <a href="https://github.com/2771096196/psai/releases/tag/v2.2.2-macos-arm64">下载 macOS Apple Silicon 2.2.2</a> ·
+  <a href="https://github.com/2771096196/psai/releases/tag/v2.5.1">下载 Windows 2.5.1 预发布版</a> ·
+  <a href="https://github.com/2771096196/psai/releases/tag/v2.5.0-macos-arm64">下载 macOS Apple Silicon 2.5.0</a> ·
   <a href="https://thoudreamer.com/#download">官方网站与下载入口</a> ·
-  <a href="https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2">Windows 2.2.2 备用镜像</a> ·
+  <a href="https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.1">Windows 2.5.1 备用镜像</a> ·
   QQ 群 <code>465662008</code>
 </p>
 
 <p align="center">
-  <a href="https://github.com/2771096196/psai/releases/tag/v2.2.2"><img src="https://img.shields.io/badge/Windows-2.2.2%20Preview-7c5cff" alt="Windows 2.2.2 预发布"></a>
+  <a href="https://github.com/2771096196/psai/releases/tag/v2.5.1"><img src="https://img.shields.io/badge/Windows-2.5.1%20Preview-7c5cff" alt="Windows 2.5.1 预发布"></a>
   <img src="https://img.shields.io/badge/Photoshop-26.0%2B-31A8FF" alt="Photoshop 26.0+">
   <img src="https://img.shields.io/badge/Windows-x64-4b8bfd" alt="Windows x64">
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-9acb75" alt="macOS Apple Silicon">
@@ -37,7 +37,19 @@ Photoshop 精修之间反复往返的创作者。
 > 校色不需要聊天套餐。Chat 与 GRS 是独立第三方服务，实际模型调用费用由相应服务商收取。
 > Windows 2.1.1 登录后可选择官方免费 MiniMax M3.1 Flash Chat，开放状态及套餐额度由运营提供；取消后使用自己的 Chat 配置。图片生成仍使用独立 GRS Key。Skills 发放与社区同步仍在建设中。
 
-## Windows 2.2.2：透明辉光、大图处理与工坊修复
+## Windows 2.5.1 · 分层生成与贴回对齐
+
+[下载 Windows 2.5.1 预发布版](https://github.com/2771096196/psai/releases/tag/v2.5.1) · [备用镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.1) · [下载 macOS 2.5.0](https://github.com/2771096196/psai/releases/tag/v2.5.0-macos-arm64)
+
+- **自由生图**　打开「预设生成 → 选预设 → 自由生图」，输入文字或拖入参考图。原 API 模式的草稿与结果保留在任务列表中。
+- **Banana 3**　新任务默认请求分层，也可以选整图或透明背景。实际层数由模型决定。按组对比整图，勾选要保留的层，再预览叠加效果。
+- **贴回 Photoshop**　像素层和智能对象均保留透明区域。贴回时校准宽高与位置，重试沿用原画布定位和图层顺序，合并参考默认隐藏。
+- **断线恢复**　回到原对话，点「查看本轮回复」读取已保存的内容，避免重复提交。
+- **更多创作方式**　新增 GPT Image 2.6、Flare 和 Sunburst 静态生图。也可在「创作」整理 Midjourney 提示词，在其官网生成后置入下载结果。
+
+Windows 2.5.1 从 GitHub 下载。百度网盘暂为 2.2.2，旧版下载入口保留在下方。
+
+## Windows 2.2.2 · 透明辉光、大图处理与工坊修复（历史版）
 
 [下载 2.2.2 预发布版](https://github.com/2771096196/psai/releases/tag/v2.2.2) · [备用镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2)
 
@@ -107,8 +119,8 @@ Windows 2.1.0 历史版本提供两个 GitHub Release 和[百度网盘下载](ht
 修复画面、加入道具或调整氛围，都可以围绕同一个 Photoshop 选区继续完成。
 
 - **选区旁浮条（Windows Beta）**：框选后就近输入需求，或选择填充、扩图、移除、修复、清理路人杂物的可编辑提示词。输入非空文字并提交后才读取 Photoshop 像素。
-- **Fast 与 Agent 自由选择**：Fast 默认生成 3 张并逐张自动贴回本轮可用结果，张数可选 1–8；勾选 Agent 则带着同一选区和参考图进入 AI 协作。Fast 默认 Nano Banana Pro / 4K，可改为当前可用模型支持的分辨率。
-- **最多 5 张浮条参考图**：拖入或点选 JPEG、PNG、WebP，并给每张图写清用途；借造型、材质或氛围，PS 选区始终是修改与贴回的主锚点。
+- **Fast 与 Agent 自由选择**：Fast 默认生成 3 张并逐张自动贴回本轮可用结果，张数可选 1–8；勾选 Agent 则带着同一选区和参考图进入 AI 协作。提交前可检查模型与分辨率。
+- **浮条参考图**：拖入或点选 JPEG、PNG、WebP，并给每张图写清用途；借造型、材质或氛围，PS 选区始终是修改与贴回的主锚点。
 - **三种 Fast 对齐选择**：Dreamer、PS 原生或关闭内容对齐。结果可再次贴回并尝试另一种对齐方式，复用已生成图片，不再发起生图请求。
 - **生成历史接续工作**：只读最终卡保留实际 Prompt、图片和参数；生成与贴回分别显示进度。收起浮条或换选区后，已提交任务继续处理原选区，历史记录可回看并再次贴回。
 - **自动校色（Beta）**：从结果卡直接展开，也可从快捷入口进入。自动寻找原图与结果中可靠的对应区域，或手动指定参考范围，为整个目标创建剪贴 RGB 曲线；图层与图层组均可选择。
@@ -131,16 +143,14 @@ Windows 2.1.0 历史版本提供两个 GitHub Release 和[百度网盘下载](ht
 
 | 模式 | 你想解决的问题 | 实际怎么开始 | 图片与模型 |
 | --- | --- | --- | --- |
-| **✂️ 极简模式｜框选即改** | “就改这里”：移除杂物、填补空白、局部修复或快速加入元素 | Windows 画布旁浮条，保持 Fast，检查张数后提交；默认 3 张、可选 1–8 张，可用结果逐张自动贴回，无需第二次确认（Beta） | PS 选区为主图，最多 5 张辅助图；在浮条选生图模型和尺寸，独立 GRS Key 即可；每张独立计费 |
-| **🧠 Agent 模式｜深化需求** | “帮我想清楚”：需求不完整、多个问题、复杂合成或需要比较方案 | 进入现有“Dreamer AI 搭档”，也可从浮条勾选 Agent；对话中深化目标、分析问题、选择职业 Skills，再检查最终 Review | 会话可保留多张素材；本轮生成选 1 张主图 + 最多 5 张辅助图。Chat 负责理解，GRS 模型在最终卡中选择 |
-| **🎛️ 预设模式｜快捷工作流** | “按这个方法做”：高频修图、复用预设、已有成熟 Prompt | 进入现有“极速模式 / 简洁模式”预设工作区：选预设 → 调整 → 生成；也可临时手写或按需看图升级 Prompt | PS 主图 + 最多 5 张生图辅助图；在调整页选模型、尺寸、比例与候选。直接生成只需 GRS；看图升级另需 Chat |
+| **✂️ 极简模式｜框选即改** | “就改这里”：移除杂物、填补空白、局部修复或快速加入元素 | Windows 画布旁浮条，保持 Fast，检查张数后提交；默认 3 张、可选 1–8 张，可用结果逐张自动贴回，无需第二次确认（Beta） | PS 选区为主图，可用参考图数量见浮条；在浮条选生图模型和尺寸，独立 GRS Key 即可；每张独立计费 |
+| **🧠 Agent 模式｜深化需求** | “帮我想清楚”：需求不完整、多个问题、复杂合成或需要比较方案 | 进入现有“Dreamer AI 搭档”，也可从浮条勾选 Agent；对话中深化目标、分析问题、选择职业 Skills，再检查最终 Review | 会话可保留多张素材；单次参考图数量以提交前的提示为准。Chat 负责理解，GRS 模型在最终卡中选择 |
+| **🎛️ 预设模式｜快捷工作流** | “按这个方法做”：高频修图、复用预设、已有成熟 Prompt | Windows 版进入「预设生成」，选择预设、自由生图或手写修图，按需看图优化提示词 | 可用文字、PS 主图或参考图。在调整页选模型、尺寸、比例与候选。直接生成只需 GRS；看图升级另需 Chat |
 
-模式名称是使用方式的对照：当前安装包仍可显示“Fast”“Dreamer AI 搭档”“极速模式”等
-原有入口名称，无需寻找一个新增的三选一卡片界面。极简追求就地修改，Agent 深化需求与
-方案，预设复用明确步骤；三者共享可编辑贴回与本地记录。
+Windows 版可以从画布旁的浮条、AI 修图搭档或预设生成开始。生成结果可继续编辑，任务记录保存在本机。
 
-Agent 会话中的素材数量不等于一次能发给生图模型的数量。当前单次 GRS 输入上限为
-**1 张主图 + 最多 5 张辅助图**；异形选区的系统参考图也会占槽，实际以最终卡显示为准。
+Windows 2.5.1 中，Dreamer 通过 GRS 生图时一次最多发送 **8 张图片**。自由生图没有主图时可加入 8 张参考图，有 PS 主图时可加 7 张，异形选区还需占用 2 个位置。具体以当前任务显示的剩余数量为准。
+
 Fast 的提交就是本次生成与自动贴回的确认；关闭浮条只影响显示，已经提交的任务继续。
 页面重载只恢复历史状态，不会重新生成或自动补贴。
 
@@ -296,7 +306,7 @@ Dreamer 会拟合剪贴 RGB 曲线，并读取 Photoshop 实际渲染结果检�
 ## 一次完整工作流
 
 1. 在 Photoshop 打开副本，选择要修改的局部；没有选区时 Dreamer 使用整张文档。
-2. 选择 ✂️ 极简、🧠 Agent 或 🎛️ 预设模式，说明目标并标明参考图用途；当前单次生图最多 5 张辅助图，系统参考也会占用名额。
+2. 选择 ✂️ 极简、🧠 Agent 或 🎛️ 预设模式，说明目标并标明参考图用途。生成前核对剩余参考图数量。
 3. 生成前检查实际发送图片、Prompt、模型、尺寸、候选数和保护项。
 4. 查看真实候选；极简模式逐张自动贴回可用结果，其他模式按需选择贴回。Dreamer 建立新图层、智能对象或任务组，不覆盖原图。
 5. 回到 Photoshop 检查蒙版与对齐，再从结果卡使用自动校色，或用曲线、色彩平衡和混合模式完成最后的人工判断。
@@ -306,21 +316,31 @@ Dreamer 会拟合剪贴 RGB 曲线，并读取 Photoshop 实际渲染结果检�
 
 ## 安装与首次使用
 
-Windows 2.1.1 的目标运行环境：
+Windows 2.5.1 适用环境
 
 - Windows x64；
 - Adobe Photoshop 2025、Photoshop 2026 或更高版本；
 - Photoshop 内部版本 26.0 或更高。
 
-安装步骤：
+### 安装或更新
 
-1. 从 [Windows 2.1.1 GitHub Release](https://github.com/2771096196/psai/releases/tag/v2.1.1) 下载 ZIP；[官网](https://thoudreamer.com/#download)的不同下载渠道保留各自已发布的版本标签。
-2. 解压后，把单个 `Dreamer` 文件夹放入 Photoshop 的 `Plug-ins` 目录。
-3. 完全退出并重新打开 Photoshop。
+1. 从 [Windows 2.5.1 GitHub Release](https://github.com/2771096196/psai/releases/tag/v2.5.1) 选择 EXE 或 ZIP，核对发布说明里的 SHA-256，备份数据并退出 Photoshop。
+2. 运行 EXE 自动安装或更新。手动安装请解压 ZIP，将单个 `Dreamer` 文件夹放入 Photoshop 的 `Plug-ins` 目录。
+3. 重新打开 Photoshop，从增效工具菜单打开 Dreamer。
 4. 打开 Dreamer 即可进入免费插件；账号登录可选，无需激活码和设备绑定。
 5. 直接生图只需配置 GRS Key；需要看图升级或 AI 搭档时，再配置 Chat 服务。先用照片副本完成一次 1K、单候选测试。
 
-### macOS Apple Silicon 2.2.2（预发布）
+### macOS Apple Silicon 2.5.0（预发布）
+
+[GitHub 下载 2.5.0](https://github.com/2771096196/psai/releases/tag/v2.5.0-macos-arm64) · [备用镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.0-macos-arm64) · [百度网盘](https://pan.baidu.com/s/1g82Xp6oSy_pX0Q9yP3I-qg?pwd=1234)（提取码 **1234**）
+
+适用于 M 系列 Mac 与 Photoshop 2026。可按组预览、还原透明前景并重试贴回。升级前备份 `Dreamer/user-data`。本包未经过 Developer ID 签名和 Apple 公证，首次启动请阅读[官网安装指引](https://thoudreamer.com/#download-macos)。
+
+`Dreamer-2.5.0-macos-arm64-commercial-20261212-180348.zip`（122,855,020 字节）
+
+SHA-256 `b69c3035ce81d3c933b41e68169f86dc07cbd4d45b93afeee2db81e5fc85ef2b`
+
+### macOS Apple Silicon 2.2.2（历史预发布）
 
 [GitHub 下载 2.2.2](https://github.com/2771096196/psai/releases/tag/v2.2.2-macos-arm64) · [备用镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2-macos-arm64) · [百度网盘](https://pan.baidu.com/s/1q4OgU-wRyVW6SK4xU6WLMA?pwd=1234)（提取码 **1234**）。
 
@@ -340,7 +360,7 @@ SHA-256：`b027ad3e54e21d695d0d1d3a8287d142dcc4549453b208a5633425e3025f4aea`。
 [Mac GitHub 下载](https://github.com/2771096196/psai/releases/tag/v2.0.1-macos-arm64) ·
 [备用镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.0.1-macos-arm64) ·
 [百度网盘 2.0.1](https://pan.baidu.com/s/1twyI48WAKHyZ3psQjXgphQ?pwd=1234)（提取码 `1234`）。
-以下为历史 2.0.1 的说明与入口；2.2.2 请使用上方百度网盘，旧版本继续保留。
+其他版本见下方历史下载列表。
 
 适用于 M 系列芯片的 Mac。2.0.1 修复 Photoshop 首次打开原生面板时可能错过显示事件、
 导致本机服务未启动的问题：加入有限次面板状态对账、启动进度与失败后的打开/重试入口；
@@ -370,16 +390,17 @@ Photoshop UXP 存储。更新前请备份。
 
 ## 下载、交流与共创
 
-- [GitHub 主仓 · Windows 2.2.2 预发布](https://github.com/2771096196/psai/releases/tag/v2.2.2)
-- [GitHub 备用镜像 · Windows 2.2.2 预发布](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2)
+- [GitHub 主仓 · Windows 2.5.1 预发布](https://github.com/2771096196/psai/releases/tag/v2.5.1)
+- [GitHub 备用镜像 · Windows 2.5.1 预发布](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.1)
 - [GitHub · Windows 2.0.1 稳定历史版](https://github.com/2771096196/psai/releases/tag/v2.0.1)
 - [百度网盘 · Windows 2.2.2 / 安装器 r2](https://pan.baidu.com/s/1SRWh1TUFCek5F953ZRG-wg?pwd=1234)（提取码：`1234`，永久有效，EXE + ZIP）
 - [百度网盘 · Windows 旧版 2.2.1 / 安装器 r4](https://pan.baidu.com/s/1OaS2AYEjv16HG-FFA79WEw?pwd=jr37)（提取码：`jr37`，EXE + ZIP）
 - [百度网盘 · Windows 2.1.0 历史版](https://pan.baidu.com/s/1dmtggvoJ1GQvhoS1xGwjxA?pwd=7777)（提取码：`7777`，永久有效）
 - [百度网盘 · Windows 1.5.1 历史版](https://pan.baidu.com/s/1hYnnX6qBmLpRAJXAS8NN7w?pwd=7777)（提取码：`7777`，此旧分享不提供 2.1.0）
 - [GitHub · macOS Apple Silicon 2.0.1](https://github.com/2771096196/psai/releases/tag/v2.0.1-macos-arm64)
-- [GitHub · macOS Apple Silicon 2.2.2 预发布](https://github.com/2771096196/psai/releases/tag/v2.2.2-macos-arm64)
-- [百度网盘 · macOS Apple Silicon 2.2.2](https://pan.baidu.com/s/1q4OgU-wRyVW6SK4xU6WLMA?pwd=1234)（提取码：`1234`，永久有效）
+- [GitHub · macOS Apple Silicon 2.5.0 预发布](https://github.com/2771096196/psai/releases/tag/v2.5.0-macos-arm64)
+- [百度网盘 · macOS Apple Silicon 2.5.0](https://pan.baidu.com/s/1g82Xp6oSy_pX0Q9yP3I-qg?pwd=1234)（提取码 `1234`）
+- [百度网盘 · macOS Apple Silicon 2.2.2 历史版](https://pan.baidu.com/s/1q4OgU-wRyVW6SK4xU6WLMA?pwd=1234)（提取码：`1234`，永久有效）
 - [百度网盘 · macOS Apple Silicon 2.0.1](https://pan.baidu.com/s/1twyI48WAKHyZ3psQjXgphQ?pwd=1234)（提取码：`1234`）
 - [百度网盘 · macOS Apple Silicon 1.5.1 历史版](https://pan.baidu.com/s/1c1VHg00ToS5YzgFKCJ_BaA?pwd=7777)（提取码：`7777`，永久有效）
 - [Dreamer 官方网站](https://thoudreamer.com/)
@@ -392,12 +413,14 @@ Photoshop UXP 存储。更新前请备份。
 
 | 平台 | 版本 | GitHub 主仓 / 镜像 | 百度网盘 |
 | --- | --- | --- | --- |
-| macOS Apple Silicon | 2.2.2（当前预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.2.2-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2-macos-arm64) | [下载](https://pan.baidu.com/s/1q4OgU-wRyVW6SK4xU6WLMA?pwd=1234)，`1234`，永久有效 |
+| macOS Apple Silicon | 2.5.0（当前预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.5.0-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.0-macos-arm64) | [下载](https://pan.baidu.com/s/1g82Xp6oSy_pX0Q9yP3I-qg?pwd=1234)，`1234` |
+| macOS Apple Silicon | 2.2.2（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.2.2-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2-macos-arm64) | [下载](https://pan.baidu.com/s/1q4OgU-wRyVW6SK4xU6WLMA?pwd=1234)，`1234`，永久有效 |
 | macOS Apple Silicon | 2.0.1（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.0.1-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.0.1-macos-arm64) | [下载](https://pan.baidu.com/s/1twyI48WAKHyZ3psQjXgphQ?pwd=1234)，`1234` |
 | macOS Apple Silicon | 2.0.0（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.0.0-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.0.0-macos-arm64) | 尚未提供 |
 | macOS Apple Silicon | 1.5.1（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v1.5.1-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v1.5.1-macos-arm64) | [下载](https://pan.baidu.com/s/1c1VHg00ToS5YzgFKCJ_BaA?pwd=7777)，`7777` |
 | macOS Apple Silicon | 1.5.0（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v1.5.0-macos-arm64) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v1.5.0-macos-arm64) | [下载](https://pan.baidu.com/s/1Wn0wueAA6DHd6K72NRECEw?pwd=1234)，`1234` |
-| Windows x64 | 2.2.2 / r2（当前预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.2.2) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2) | [下载](https://pan.baidu.com/s/1SRWh1TUFCek5F953ZRG-wg?pwd=1234)，`1234`，永久有效，EXE + ZIP |
+| Windows x64 | 2.5.1（当前预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.5.1) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.5.1) | — |
+| Windows x64 | 2.2.2 / r2（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.2.2) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.2) | [下载](https://pan.baidu.com/s/1SRWh1TUFCek5F953ZRG-wg?pwd=1234)，`1234`，永久有效，EXE + ZIP |
 | Windows x64 | 2.2.1 / r4（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.2.1) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.2.1) | [下载](https://pan.baidu.com/s/1OaS2AYEjv16HG-FFA79WEw?pwd=jr37)，`jr37`，EXE + ZIP |
 | Windows x64 | 2.1.1（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.1.1) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.1.1) | 未提供独立分享 |
 | Windows x64 | 2.1.0（历史预发布） | [主仓](https://github.com/2771096196/psai/releases/tag/v2.1.0) / [镜像](https://github.com/2771096196/PSAI-Dreamer/releases/tag/v2.1.0) | [下载](https://pan.baidu.com/s/1dmtggvoJ1GQvhoS1xGwjxA?pwd=7777)，`7777`，永久有效 |
